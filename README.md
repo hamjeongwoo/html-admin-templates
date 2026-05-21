@@ -40,6 +40,7 @@ http://127.0.0.1:8000/
 - Dev Cursor Agent
 - Dev Expo Platform
 - No-code Lovable Studio
+- Security Sentri Portal
 
 ## 폴더 구조
 

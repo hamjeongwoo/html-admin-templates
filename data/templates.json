@@ -68,5 +68,15 @@
     "thumbnail": "assets/images/thumbnails/no-code-lovable-studio.png",
     "url": "templates/no-code-lovable-studio/index.html",
     "loginUrl": "templates/no-code-lovable-studio/login.html"
+  },
+  {
+    "id": "security-sentri-portal",
+    "name": "Security Sentri Portal",
+    "description": "점검업무분류 관리 화면을 Sentri 계열 midnight/lime 콘솔 감성으로 재해석한 보안 포털 템플릿",
+    "status": "building",
+    "tags": ["security", "sentri", "portal", "classification", "datagrid"],
+    "thumbnail": "assets/images/thumbnails/security-sentri-portal.png",
+    "url": "templates/security-sentri-portal/index.html",
+    "loginUrl": "templates/security-sentri-portal/login.html"
   }
 ]

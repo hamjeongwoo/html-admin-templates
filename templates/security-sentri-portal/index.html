@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentri Security Portal</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="portal-shell">
+    <aside class="side-panel" aria-label="보안 포털 메뉴">
+      <div class="brand-row">
+        <a class="brand" href="index.html">보안 포털</a>
+        <button class="hamburger" type="button" aria-label="메뉴 접기">☰</button>
+      </div>
+
+      <nav class="side-nav">
+        <a href="#"><span>◉</span>대시보드</a>
+        <a href="#"><span>▣</span>마이서비스</a>
+        <a href="#"><span>▰</span>법제처 관리</a>
+        <section class="nav-group open">
+          <button type="button"><span>⌘</span>관리체계</button>
+          <div class="nav-depth">
+            <section class="nav-sub open">
+              <button type="button">점검업무</button>
+              <div>
+                <a class="active" href="#class-table">점검업무분류</a>
+                <a href="#class-table">점검업무버전관리</a>
+                <a href="#class-table">점검분류관리</a>
+                <a href="#class-table">점검항목관리</a>
+                <a href="#class-table">점검분류항목맵핑</a>
+              </div>
+            </section>
+            <section class="nav-sub">
+              <button type="button">인증업무</button>
+              <div>
+                <a href="#">인증기관</a>
+                <a href="#">심사관리</a>
+              </div>
+            </section>
+            <section class="nav-sub">
+              <button type="button">사규업무</button>
+              <div>
+                <a href="#">규정관리</a>
+              </div>
+            </section>
+          </div>
+        </section>
+        <a href="#"><span>▤</span>[고객]컴플라이언스</a>
+        <a href="#"><span>□</span>[고객]보안운영</a>
+        <a href="#"><span>☷</span>[고객]보안점검</a>
+        <a href="#"><span>▲</span>[고객]위험관리</a>
+        <a href="#"><span>◒</span>고객사관리</a>
+        <a href="#"><span>●</span>커뮤니티</a>
+        <a href="#"><span>✤</span>메타관리</a>
+        <a href="#"><span>⚙</span>시스템관리</a>
+      </nav>
+    </aside>
+
+    <div class="workbench">
+      <header class="topbar">
+        <div class="breadcrumb">
+          <span>⌂ 홈</span>
+          <span>›</span>
+          <span>관리체계</span>
+          <span>›</span>
+          <span>점검업무</span>
+          <span>›</span>
+          <strong>점검업무분류</strong>
+          <button type="button" aria-label="즐겨찾기">★</button>
+        </div>
+
+        <div class="utility">
+          <label class="global-search">
+            <input type="search" placeholder="메뉴, 기능 검색..." aria-label="메뉴 기능 검색">
+            <span>⌕</span>
+          </label>
+          <button class="icon-button" type="button" aria-label="전체화면">⛶</button>
+          <button class="icon-button has-badge" type="button" aria-label="북마크">◆<span>6</span></button>
+          <button class="icon-button" type="button" aria-label="알림">♟</button>
+          <button class="user-chip" type="button"><strong>AD</strong><span>시스템관리자 이드민관리자권한</span><em>2</em></button>
+        </div>
+      </header>
+
+      <div class="tabs-row" aria-label="열린 메뉴">
+        <button type="button">대시보드 <span>↻</span> <i>×</i></button>
+        <button class="active" type="button">관리체계 <i>×</i></button>
+        <button type="button">점검업무분류 <span>↻</span> <i>×</i></button>
+      </div>
+
+      <main class="content">
+        <section class="panel">
+          <div class="panel-header">
+            <h1><span>점검업무</span>분류</h1>
+            <div class="toolbar">
+              <button class="outline" id="addRow" type="button">＋ 추가</button>
+              <button class="outline" id="saveRows" type="button">▣ 저장</button>
+              <button class="outline danger" id="deleteRows" type="button">■ 삭제</button>
+            </div>
+          </div>
+
+          <form class="filter-grid" id="filterForm">
+            <label>
+              <span>점검업무대분류 <b>*</b></span>
+              <select name="major">
+                <option value="">선택</option>
+                <option>정보보안</option>
+                <option>안전환경</option>
+              </select>
+            </label>
+            <label>
+              <span>점검업무중분류 <b>*</b></span>
+              <select name="middle">
+                <option value="">선택</option>
+                <option>일반</option>
+                <option>공공</option>
+                <option>금융</option>
+              </select>
+            </label>
+            <label>
+              <span>고객데이터구분 <b>*</b></span>
+              <select name="customer">
+                <option value="">선택</option>
+                <option>공통</option>
+                <option>전용</option>
+              </select>
+            </label>
+            <label>
+              <span>사용여부 <b>*</b></span>
+              <select name="active">
+                <option value="">선택</option>
+                <option>Y</option>
+                <option>N</option>
+              </select>
+            </label>
+            <div class="filter-actions">
+              <button class="search-button" type="submit">⌕ 검색</button>
+              <button class="reset-button" id="resetFilters" type="button">⟳ 초기화</button>
+            </div>
+          </form>
+
+          <button class="collapse-handle" type="button" aria-label="검색 조건 접기">⌃</button>
+
+          <section class="grid-card" id="class-table">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th><input id="checkAll" type="checkbox" aria-label="전체 선택"></th>
+                    <th>No.</th>
+                    <th>점검업무대분류 ✎</th>
+                    <th>점검업무중분류 ✎</th>
+                    <th>점검업무분류명 ✎</th>
+                    <th>사용여부 ✎</th>
+                    <th>비고 ✎</th>
+                    <th>고객데이터구분</th>
+                    <th>등록자</th>
+                    <th>등록일</th>
+                    <th>수정자</th>
+                    <th>수정일</th>
+                  </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+              </table>
+            </div>
+            <div class="pagination">
+              <div class="pager">
+                <button type="button">≪</button>
+                <button type="button">‹</button>
+                <strong>1</strong>
+                <button type="button">›</button>
+                <button type="button">≫</button>
+              </div>
+              <div class="page-meta">
+                <span id="rowCount">전체 0건 | 0-0</span>
+                <select aria-label="페이지 크기">
+                  <option>20개</option>
+                  <option>50개</option>
+                  <option>100개</option>
+                </select>
+                <button type="button">☷</button>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

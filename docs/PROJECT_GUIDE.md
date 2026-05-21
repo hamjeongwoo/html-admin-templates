@@ -102,7 +102,7 @@
 - 외부 CSS/UI 프레임워크는 사용하지 않는다.
 - 차트 라이브러리는 Chart.js CDN을 사용할 수 있다.
 - 템플릿 수는 계속 늘어날 수 있으며 고정 제한을 두지 않는다.
-- 현재 등록된 템플릿은 `SaaS Dashboard`, `Ecommerce Dashboard`, `AI Claude Dashboard`, `AI Cohere Command`, `Dev Cursor Agent`, `Dev Expo Platform`, `No-code Lovable Studio`다.
+- 현재 등록된 템플릿은 `SaaS Dashboard`, `Ecommerce Dashboard`, `AI Claude Dashboard`, `AI Cohere Command`, `Dev Cursor Agent`, `Dev Expo Platform`, `No-code Lovable Studio`, `Security Sentri Portal`다.
 - 각 템플릿은 기본으로 로그인 페이지와 대시보드 화면을 포함한다.
 - 메인 페이지 카드는 처음에는 빈 화면 또는 플레이스홀더로 표시한다.
 - 템플릿 완성 후 실제 스크린샷으로 카드 썸네일을 교체한다.
