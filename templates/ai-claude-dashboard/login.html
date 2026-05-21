@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Ops Login</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="login-shell">
+    <section class="login-copy">
+      <a class="brand-mark" href="index.html" aria-label="Claude Ops home">C</a>
+      <p class="eyebrow">Secure assistant operations</p>
+      <h1>Return to the workspace where agents, policy, and model spend are edited with care.</h1>
+      <p>Access is reserved for operators who monitor Claude-powered workflows, safety reviews, and production model telemetry.</p>
+      <div class="login-proof">
+        <article>
+          <strong>99.98%</strong>
+          <span>admin console uptime</span>
+        </article>
+        <article>
+          <strong>18m</strong>
+          <span>median escalation SLA</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="login-card" aria-label="Sign in form">
+      <div class="panel-header">
+        <p class="eyebrow">Operator sign in</p>
+        <span class="status-dot">SSO ready</span>
+      </div>
+      <form>
+        <label for="email">Work email</label>
+        <input id="email" type="email" placeholder="operator@company.com" autocomplete="email">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="••••••••••••" autocomplete="current-password">
+
+        <div class="form-row">
+          <label class="checkline">
+            <input type="checkbox" checked>
+            Keep this device trusted
+          </label>
+          <a href="#">Reset access</a>
+        </div>
+
+        <button class="coral-button wide" type="submit">Enter dashboard</button>
+      </form>
+
+      <div class="login-code">
+        <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <pre><code>auth.scope = [
+  "model.read",
+  "agent.write",
+  "safety.review"
+]</code></pre>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

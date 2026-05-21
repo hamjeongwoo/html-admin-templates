@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cohere Command Center</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>Command R+ governance window closes in 03:42 UTC</span>
+    <a href="#evaluation">Review evaluation pack</a>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Cohere Command Center home">
+      <span class="brand-mark">C</span>
+      <span>Command Center</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li class="has-menu">
+          <button type="button">Platform</button>
+          <div class="mega-menu">
+            <div class="menu-column">
+              <strong>Deployments</strong>
+              <a href="#deployments">Active endpoints</a>
+              <a href="#deployments">Canary releases</a>
+              <div class="depth-group">
+                <span>Environments</span>
+                <a href="#production">Production</a>
+                <a href="#staging">Staging</a>
+              </div>
+            </div>
+            <div class="menu-column">
+              <strong>Models</strong>
+              <a href="#research">Command R+</a>
+              <a href="#research">Embed v4</a>
+              <div class="depth-group">
+                <span>Safety layers</span>
+                <a href="#governance">PII guardrails</a>
+                <a href="#governance">Citation policy</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="has-menu">
+          <button type="button">Governance</button>
+          <div class="mega-menu compact">
+            <div class="menu-column">
+              <strong>Audits</strong>
+              <a href="#governance">Risk queue</a>
+              <a href="#evaluation">Evaluation scorecards</a>
+              <div class="depth-group">
+                <span>Approvals</span>
+                <a href="#production">Legal hold</a>
+                <a href="#production">Production gate</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="login.html">Sign in</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="eyebrow">Enterprise AI deployment command</p>
+        <h1>Operate governed inference at production scale.</h1>
+      </div>
+      <div class="hero-meta">
+        <p>One operating surface for inference health, model evaluations, security review, and deployment cadence across enterprise AI workloads.</p>
+        <div class="trust-strip" aria-label="Trusted operating domains">
+          <span>Finance</span>
+          <span>Healthcare</span>
+          <span>Legal</span>
+          <span>Public sector</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-band" aria-label="Live inference status">
+      <div class="band-header">
+        <div>
+          <p class="eyebrow light">Live product surface</p>
+          <h2>Global inference fabric</h2>
+        </div>
+        <span class="status-pill">All regions nominal</span>
+      </div>
+      <div class="band-grid">
+        <article class="terminal-panel">
+          <div class="panel-top">
+            <span>command-prod-us-east</span>
+            <span>12 active policies</span>
+          </div>
+          <div class="terminal-lines" aria-label="Deployment route activity">
+            <p><span>route</span> /v2/chat enterprise-secure</p>
+            <p><span>policy</span> pii-redaction: enforced</p>
+            <p><span>eval</span> retrieval-groundedness 94.8</p>
+            <p><span>region</span> us-east-1, eu-central-1, ap-south-1</p>
+          </div>
+        </article>
+        <div class="kpi-grid" aria-label="Key performance indicators">
+          <article class="kpi-card">
+            <span>Inference volume</span>
+            <strong>48.2M</strong>
+            <em>+12.4% week over week</em>
+          </article>
+          <article class="kpi-card">
+            <span>P95 latency</span>
+            <strong>184ms</strong>
+            <em>-21ms from target</em>
+          </article>
+          <article class="kpi-card">
+            <span>Uptime</span>
+            <strong>99.992%</strong>
+            <em>30 day rolling SLA</em>
+          </article>
+          <article class="kpi-card">
+            <span>Evaluation score</span>
+            <strong>94.8</strong>
+            <em>groundedness suite</em>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="analytics-row" id="evaluation">
+      <div class="section-heading">
+        <p class="eyebrow">Inference and evaluation</p>
+        <h2>Production telemetry without ornamental noise.</h2>
+      </div>
+      <div class="chart-shell">
+        <div class="chart-header">
+          <span>Inference volume by hour</span>
+          <a href="#deployments">Open routing map</a>
+        </div>
+        <canvas id="volumeChart" height="120" aria-label="Inference volume chart"></canvas>
+      </div>
+      <div class="score-stack">
+        <div class="score-row">
+          <span>Grounded answers</span>
+          <strong>96.1%</strong>
+        </div>
+        <div class="score-row">
+          <span>Policy pass rate</span>
+          <strong>99.4%</strong>
+        </div>
+        <div class="score-row">
+          <span>Human review escapes</span>
+          <strong>0.07%</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="rule-list-section" id="deployments">
+      <div class="section-heading narrow">
+        <p class="eyebrow">Deployment ledger</p>
+        <h2>Critical endpoints</h2>
+      </div>
+      <div class="rule-list">
+        <article class="rule-item" id="production">
+          <span class="taxonomy">Production</span>
+          <div>
+            <h3>Command R+ secure assistant</h3>
+            <p>Multi-region inference with retrieval policy, customer-managed keys, and weekly legal review.</p>
+          </div>
+          <strong>Healthy</strong>
+        </article>
+        <article class="rule-item" id="staging">
+          <span class="taxonomy">Staging</span>
+          <div>
+            <h3>Agent tool-use pilot</h3>
+            <p>Internal workflow agents with sandboxed connectors and forced citation coverage.</p>
+          </div>
+          <strong>Canary 28%</strong>
+        </article>
+        <article class="rule-item">
+          <span class="taxonomy">Review</span>
+          <div>
+            <h3>Embed v4 search expansion</h3>
+            <p>Semantic index refresh for regulated knowledge bases and audit-grade query logging.</p>
+          </div>
+          <strong>Pending</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-grid" id="research">
+      <div class="research-copy">
+        <p class="eyebrow">Research cadence</p>
+        <h2>Model governance moves with the lab, not after it.</h2>
+        <p>Evaluation suites, safety notes, deployment gates, and incident observations share the same review rhythm.</p>
+      </div>
+      <div class="research-list">
+        <article>
+          <span>01</span>
+          <h3>Retrieval stress test</h3>
+          <p>Large-context queries across internal policy corpora.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Classifier drift watch</h3>
+          <p>Safety layer variance tracked across industries.</p>
+        </article>
+        <article id="governance">
+          <span>03</span>
+          <h3>Board audit packet</h3>
+          <p>Weekly export of approvals, incidents, and model changes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

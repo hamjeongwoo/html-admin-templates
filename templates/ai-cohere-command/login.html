@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | Cohere Command Center</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="login-page">
+  <header class="login-header">
+    <a class="brand" href="index.html" aria-label="Back to dashboard">
+      <span class="brand-mark">C</span>
+      <span>Command Center</span>
+    </a>
+    <a class="text-link" href="index.html">Return to dashboard</a>
+  </header>
+
+  <main class="login-shell">
+    <section class="login-intro">
+      <p class="eyebrow">Enterprise access</p>
+      <h1>Sign in to the inference control plane.</h1>
+      <p>Authenticate to inspect deployment status, approve model changes, and export governance evidence.</p>
+      <div class="login-proof">
+        <div>
+          <span>99.992%</span>
+          <small>rolling uptime</small>
+        </div>
+        <div>
+          <span>12</span>
+          <small>active guardrails</small>
+        </div>
+        <div>
+          <span>4</span>
+          <small>review domains</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-card-top">
+        <p class="eyebrow">Secure workspace</p>
+        <h2 id="login-title">Operator sign in</h2>
+      </div>
+      <form>
+        <label for="email">Work email</label>
+        <input id="email" name="email" type="email" placeholder="name@company.com" autocomplete="email">
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter password" autocomplete="current-password">
+
+        <div class="form-row">
+          <label class="check-label">
+            <input type="checkbox" name="remember">
+            Keep this device trusted
+          </label>
+          <a href="#">Reset access</a>
+        </div>
+
+        <button class="primary-button" type="submit">Continue</button>
+      </form>
+      <div class="sso-options" aria-label="SSO options">
+        <button type="button">Continue with SAML</button>
+        <button type="button">Continue with passkey</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

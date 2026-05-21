@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ecommerce Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="logo" href="../../index.html">
+        <span class="logo-mark"></span>
+        <span>Rove Market</span>
+      </a>
+      <nav class="side-nav" aria-label="Ecommerce navigation">
+        <a class="active" href="#">Overview</a>
+        <a href="#">Orders</a>
+        <a href="#">Products</a>
+        <a href="#">Inventory</a>
+        <a href="#">Customers</a>
+        <a href="#">Marketing</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard">
+      <header class="topbar">
+        <button class="menu-button" type="button" aria-label="Open menu">☰</button>
+        <strong>Store overview</strong>
+        <div class="topbar-actions">
+          <a class="button button-secondary" href="login.html">Login page</a>
+          <button class="round-button alert" type="button" aria-label="Notifications"></button>
+          <span class="avatar">HM</span>
+        </div>
+      </header>
+
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">Overview</p>
+          <h1>Ecommerce Dashboard</h1>
+        </div>
+        <button class="button button-primary" type="button">Export orders</button>
+      </section>
+
+      <section class="search-pill" aria-label="Store filters">
+        <div><span>Search</span><strong>Order, customer, product</strong></div>
+        <div><span>Status</span><strong>All orders</strong></div>
+        <div><span>Date</span><strong>Last 30 days</strong></div>
+        <div><span>Channel</span><strong>All channels</strong></div>
+        <button type="button" aria-label="Search">⌕</button>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <article class="metric-card"><span>총 매출</span><strong>$84.2K</strong><small>+14.8% vs last month</small></article>
+        <article class="metric-card"><span>주문 수</span><strong>2,418</strong><small>+326 orders</small></article>
+        <article class="metric-card"><span>평균 주문 금액</span><strong>$68.40</strong><small>+4.1% improved</small></article>
+        <article class="metric-card warning"><span>재고 경고</span><strong>18</strong><small>Needs attention</small></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel chart-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Sales Trend</h2>
+              <p>Revenue movement over the last 12 months</p>
+            </div>
+            <strong>$84.2K</strong>
+          </div>
+          <canvas id="salesChart" height="120"></canvas>
+        </article>
+
+        <aside class="stack">
+          <article class="panel">
+            <h2>Inventory alerts</h2>
+            <ul class="alert-list">
+              <li><span class="dot danger"></span>Cloud runner sneakers low stock</li>
+              <li><span class="dot"></span>Weekend tote restock due</li>
+              <li><span class="dot"></span>Linen set demand spike</li>
+              <li><span class="dot muted"></span>Desk lamp stagnant for 21 days</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h2>Category sales</h2>
+            <div class="category-row"><span>Apparel</span><strong>38%</strong></div>
+            <div class="bar"><span style="width:38%"></span></div>
+            <div class="category-row"><span>Electronics</span><strong>24%</strong></div>
+            <div class="bar"><span style="width:24%"></span></div>
+            <div class="category-row"><span>Home</span><strong>22%</strong></div>
+            <div class="bar"><span style="width:22%"></span></div>
+            <div class="category-row"><span>Beauty</span><strong>16%</strong></div>
+            <div class="bar"><span style="width:16%"></span></div>
+          </article>
+        </aside>
+      </section>
+
+      <section class="commerce-grid">
+        <article class="panel orders-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Recent orders</h2>
+              <p>Latest order activity across all channels</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Order</th><th>Customer</th><th>Status</th><th>Total</th><th>Date</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>#10482</td><td>Mina Park</td><td><span class="badge paid">Paid</span></td><td>$128.00</td><td>Today</td></tr>
+                <tr><td>#10481</td><td>Leo Kim</td><td><span class="badge pending">Pending</span></td><td>$84.50</td><td>Today</td></tr>
+                <tr><td>#10480</td><td>Sophia Lee</td><td><span class="badge fulfilled">Fulfilled</span></td><td>$242.00</td><td>Yesterday</td></tr>
+                <tr><td>#10479</td><td>Jun Choi</td><td><span class="badge refunded">Refunded</span></td><td>$49.00</td><td>2 days ago</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel products-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Popular products</h2>
+              <p>Photo-first cards for top sellers</p>
+            </div>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-photo photo-a"><span>Best seller</span><button aria-label="Save product"></button></div>
+              <strong>Cloud Runner</strong>
+              <small>Sneakers · 842 sold</small>
+              <b>$42.8K</b>
+            </article>
+            <article class="product-card">
+              <div class="product-photo photo-b"><span>New</span><button aria-label="Save product"></button></div>
+              <strong>Weekend Tote</strong>
+              <small>Bags · 516 sold</small>
+              <b>$28.4K</b>
+            </article>
+            <article class="product-card">
+              <div class="product-photo photo-c"><span>Low stock</span><button aria-label="Save product"></button></div>
+              <strong>Linen Home Set</strong>
+              <small>Home · 392 sold</small>
+              <b>$19.7K</b>
+            </article>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

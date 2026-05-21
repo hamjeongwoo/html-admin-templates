@@ -1,0 +1,72 @@
+[
+  {
+    "id": "saas-dashboard",
+    "name": "SaaS Dashboard",
+    "description": "구독 매출, 고객 상태, 제품 사용량을 한눈에 관리하는 SaaS 관리자 템플릿",
+    "status": "building",
+    "tags": ["saas", "dashboard", "subscription", "analytics"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/saas-dashboard/index.html",
+    "loginUrl": "templates/saas-dashboard/login.html"
+  },
+  {
+    "id": "ecommerce-dashboard",
+    "name": "Ecommerce Dashboard",
+    "description": "상품 이미지, 주문, 매출, 재고 상태를 사진 중심 UI로 관리하는 이커머스 관리자 템플릿",
+    "status": "building",
+    "tags": ["ecommerce", "dashboard", "orders", "inventory", "photo-led"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/ecommerce-dashboard/index.html",
+    "loginUrl": "templates/ecommerce-dashboard/login.html"
+  },
+  {
+    "id": "ai-claude-dashboard",
+    "name": "AI Claude Dashboard",
+    "description": "warm cream, coral, dark product surface 기반의 AI 에이전트 운영 관리자 템플릿",
+    "status": "building",
+    "tags": ["ai", "claude", "agents", "model-monitoring", "editorial"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/ai-claude-dashboard/index.html",
+    "loginUrl": "templates/ai-claude-dashboard/login.html"
+  },
+  {
+    "id": "ai-cohere-command",
+    "name": "AI Cohere Command",
+    "description": "enterprise AI deployment, inference, governance를 관리하는 sober command center 템플릿",
+    "status": "building",
+    "tags": ["ai", "cohere", "enterprise", "inference", "governance"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/ai-cohere-command/index.html",
+    "loginUrl": "templates/ai-cohere-command/login.html"
+  },
+  {
+    "id": "dev-cursor-agent",
+    "name": "Dev Cursor Agent",
+    "description": "warm cream IDE mockup과 AI timeline을 중심으로 한 코딩 에이전트 운영 템플릿",
+    "status": "building",
+    "tags": ["developer", "cursor", "ai-agent", "ide", "code-review"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/dev-cursor-agent/index.html",
+    "loginUrl": "templates/dev-cursor-agent/login.html"
+  },
+  {
+    "id": "dev-expo-platform",
+    "name": "Dev Expo Platform",
+    "description": "React Native 빌드, 릴리스, 배포 플로우를 관리하는 Expo 스타일 플랫폼 템플릿",
+    "status": "building",
+    "tags": ["developer", "expo", "react-native", "builds", "deploy"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/dev-expo-platform/index.html",
+    "loginUrl": "templates/dev-expo-platform/login.html"
+  },
+  {
+    "id": "no-code-lovable-studio",
+    "name": "No-code Lovable Studio",
+    "description": "프롬프트 작성기, 프로젝트 갤러리, stats strip을 갖춘 warm no-code studio 템플릿",
+    "status": "building",
+    "tags": ["no-code", "lovable", "studio", "prompt", "gallery"],
+    "thumbnail": "assets/images/placeholders/template-empty.svg",
+    "url": "templates/no-code-lovable-studio/index.html",
+    "loginUrl": "templates/no-code-lovable-studio/login.html"
+  }
+]

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Ops Workspace</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <div class="brand-block">
+        <a class="brand-mark" href="index.html" aria-label="Claude Ops home">C</a>
+        <div>
+          <p class="eyebrow">Anthropic Admin</p>
+          <h1>Claude Ops</h1>
+        </div>
+      </div>
+
+      <nav class="nav-tree">
+        <section>
+          <p class="nav-label">Workspace</p>
+          <a class="nav-item active" href="#"><span>01</span> Overview</a>
+          <div class="nav-group expanded">
+            <button type="button" class="nav-item nav-toggle" aria-expanded="true"><span>02</span> Agents</button>
+            <div class="nav-children">
+              <a href="#">Studio agents</a>
+              <div class="nav-branch">
+                <a class="branch-title" href="#">Browser control</a>
+                <div class="nav-children">
+                  <a href="#">Run history</a>
+                  <a href="#">Session replay</a>
+                  <a href="#">Policy overrides</a>
+                </div>
+              </div>
+              <a href="#">Tool permissions</a>
+            </div>
+          </div>
+          <div class="nav-group expanded">
+            <button type="button" class="nav-item nav-toggle" aria-expanded="true"><span>03</span> Models</button>
+            <div class="nav-children">
+              <a href="#">Claude 3.7 Sonnet</a>
+              <a href="#">Claude 3.5 Haiku</a>
+              <a href="#">Evaluation suites</a>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <p class="nav-label">Governance</p>
+          <div class="nav-group expanded">
+            <button type="button" class="nav-item nav-toggle" aria-expanded="true"><span>04</span> Safety review</button>
+            <div class="nav-children">
+              <a href="#">Red-team queue</a>
+              <a href="#">Refusal audit</a>
+              <a href="#">PII findings</a>
+            </div>
+          </div>
+          <a class="nav-item" href="#"><span>05</span> Billing ledger</a>
+          <a class="nav-item" href="#"><span>06</span> Members</a>
+        </section>
+      </nav>
+
+      <div class="sidebar-note">
+        <p>Today's review window</p>
+        <strong>34 model events</strong>
+        <span>12 require human sign-off</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Assistant operations</p>
+          <h2>Warm control room for agentic work</h2>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button" type="button" aria-label="Search">⌕</button>
+          <button class="icon-button" type="button" aria-label="Notifications">!</button>
+          <a class="coral-button" href="login.html">Operator login</a>
+        </div>
+      </header>
+
+      <section class="hero-grid" aria-label="Operations summary">
+        <article class="editorial-panel">
+          <p class="eyebrow">May 21 review brief</p>
+          <h3>The agent fleet is stable, with cost pressure rising in long research loops.</h3>
+          <p>Model monitoring shows elevated context reuse, fewer blocked tool calls, and a narrow safety queue around browser-control sessions.</p>
+          <div class="brief-actions">
+            <button class="coral-button" type="button">Publish brief</button>
+            <button class="ghost-button" type="button">Open evaluator</button>
+          </div>
+        </article>
+
+        <section class="kpi-grid" aria-label="KPI cards">
+          <article class="metric-card">
+            <span>Model usage</span>
+            <strong>8.42M</strong>
+            <small>tokens processed today</small>
+          </article>
+          <article class="metric-card">
+            <span>Token cost</span>
+            <strong>$1,284</strong>
+            <small>+6.8% vs. yesterday</small>
+          </article>
+          <article class="metric-card">
+            <span>Agent success</span>
+            <strong>94.7%</strong>
+            <small>1,208 workflows completed</small>
+          </article>
+          <article class="metric-card">
+            <span>Safety review</span>
+            <strong>12</strong>
+            <small>items awaiting policy owner</small>
+          </article>
+        </section>
+      </section>
+
+      <section class="content-grid">
+        <div class="operations-column">
+          <section class="cream-section">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Model telemetry</p>
+                <h3>Usage and spend trend</h3>
+              </div>
+              <select aria-label="Telemetry range">
+                <option>Last 7 days</option>
+                <option>Last 30 days</option>
+              </select>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="usageChart" aria-label="Token and cost trend chart"></canvas>
+            </div>
+          </section>
+
+          <section class="cream-section">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Agent workflow admin</p>
+                <h3>Active runs</h3>
+              </div>
+              <button class="ghost-button compact" type="button">Queue run</button>
+            </div>
+            <div class="run-list">
+              <article class="run-row">
+                <div>
+                  <strong>Browser control / compliance crawl</strong>
+                  <span>Workspace > Agents > Browser control > Run history</span>
+                </div>
+                <meter min="0" max="100" value="72">72%</meter>
+                <em>Reviewing</em>
+              </article>
+              <article class="run-row">
+                <div>
+                  <strong>Knowledge sync / finance archive</strong>
+                  <span>Workspace > Agents > Studio agents > Tool permissions</span>
+                </div>
+                <meter min="0" max="100" value="91">91%</meter>
+                <em>Healthy</em>
+              </article>
+              <article class="run-row">
+                <div>
+                  <strong>Safety probe / refusal regression</strong>
+                  <span>Governance > Safety review > Refusal audit</span>
+                </div>
+                <meter min="0" max="100" value="48">48%</meter>
+                <em>Flagged</em>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside class="product-panel" aria-label="Product and code status">
+          <div class="panel-header">
+            <p class="eyebrow">Live product surface</p>
+            <span class="status-dot">Operational</span>
+          </div>
+          <div class="code-window">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <pre><code>agent.run({
+  model: "claude-3-7-sonnet",
+  tools: ["browser", "vector_search"],
+  policy: {
+    safety_review: "required",
+    pii_guard: "strict"
+  }
+})
+
+event.stream("review_queue")
+  .filter(item =&gt; item.risk &gt; 0.62)
+  .assign("policy-owner")</code></pre>
+          </div>
+
+          <div class="dark-metrics">
+            <article>
+              <span>Latency p95</span>
+              <strong>1.9s</strong>
+            </article>
+            <article>
+              <span>Blocked tools</span>
+              <strong>27</strong>
+            </article>
+          </div>
+
+          <section class="safety-log">
+            <h3>Safety notes</h3>
+            <ul>
+              <li><span></span>4 browser sessions requested restricted domains.</li>
+              <li><span></span>Prompt injection detector improved by 2.4 points.</li>
+              <li><span></span>Human escalation SLA remains under 18 minutes.</li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

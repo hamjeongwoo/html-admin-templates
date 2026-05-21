@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EAS Console Login</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="login-body">
+  <main class="login-shell">
+    <section class="login-panel" aria-label="Operator sign in">
+      <a class="brand" href="index.html" aria-label="EAS Console home">
+        <span class="brand-icon">E</span>
+        <span>EAS Console</span>
+      </a>
+      <div>
+        <p class="eyebrow">Secure release operations</p>
+        <h1>Sign in to manage mobile build pipelines.</h1>
+      </div>
+      <form class="login-form">
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="admin@company.com" autocomplete="email">
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="Enter password" autocomplete="current-password">
+        </label>
+        <div class="form-row">
+          <label class="check-label">
+            <input type="checkbox" name="remember">
+            <span>Trust this device</span>
+          </label>
+          <a class="inline-link" href="#">Reset access</a>
+        </div>
+        <button class="black-button" type="submit">Continue</button>
+      </form>
+      <p class="login-note">SAML and passkey sign-in can be connected in the identity settings panel.</p>
+    </section>
+
+    <aside class="login-visual" aria-label="Release status preview">
+      <div class="mini-device">
+        <div class="mini-topbar"><span></span><span></span><span></span></div>
+        <div class="mini-command">
+          <p><span>$</span> eas submit --platform ios</p>
+          <strong>Store submission ready</strong>
+          <small>TestFlight build 4.18.0 (8127) passed metadata validation.</small>
+        </div>
+      </div>
+      <div class="login-status-card">
+        <span>Production health</span>
+        <strong>99.98%</strong>
+        <p>All release channels are serving the expected runtime version.</p>
+      </div>
+    </aside>
+  </main>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

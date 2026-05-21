@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lovable Studio Admin</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="studio-shell">
+    <header class="workspace-bar">
+      <a class="brand" href="index.html" aria-label="Lovable Studio admin home">
+        <span class="brand-mark">ls</span>
+        <span>Lovable Studio</span>
+      </a>
+
+      <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="studio-nav">Menu</button>
+
+      <nav class="studio-nav" id="studio-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a class="active" href="#compose">Compose</a></li>
+          <li class="nav-menu">
+            <button type="button" aria-expanded="false">Projects</button>
+            <div class="flyout">
+              <a href="#gallery">Gallery</a>
+              <a href="#gallery">Templates</a>
+              <div class="tier">
+                <span>Ship queue</span>
+                <a href="#workspace">Review</a>
+                <div class="tier deep">
+                  <span>Production</span>
+                  <a href="#workspace">Web apps</a>
+                  <a href="#workspace">Client portals</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#workspace">Prompts</a></li>
+          <li><a href="#signals">Signals</a></li>
+          <li><a href="#members">Members</a></li>
+          <li><a href="#settings">Settings</a></li>
+        </ul>
+      </nav>
+
+      <div class="bar-actions">
+        <button class="icon-pill" type="button" aria-label="Search"><span class="icon-search"></span></button>
+        <button class="icon-pill" type="button" aria-label="Notifications"><span class="icon-dot"></span></button>
+        <a class="dark-pill" href="login.html">Sign in</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="studio-hero" id="compose" aria-labelledby="studio-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Prompt-to-app command desk</p>
+          <h1 id="studio-title">Build, review, and ship no-code apps from one warm studio.</h1>
+        </div>
+
+        <article class="composer" aria-label="App prompt composer">
+          <div class="composer-tabs" role="tablist" aria-label="Composer mode">
+            <button class="active" type="button">Prompt</button>
+            <button type="button">Wireframe</button>
+            <button type="button">Data</button>
+          </div>
+          <label class="prompt-box">
+            <span>Describe the app</span>
+            <textarea rows="5">Create a client onboarding portal with AI intake, task tracking, payments, and a polished dashboard for account managers.</textarea>
+          </label>
+          <div class="composer-controls">
+            <div class="token-row" aria-label="Prompt suggestions">
+              <button type="button">CRM</button>
+              <button type="button">SaaS</button>
+              <button type="button">Portal</button>
+              <button type="button">AI workflow</button>
+            </div>
+            <button class="dark-button" type="button">Generate draft</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="stats-strip" aria-label="Studio statistics">
+        <article>
+          <span>Live projects</span>
+          <strong>48</strong>
+          <small>12 ready to publish</small>
+        </article>
+        <article>
+          <span>Prompt success</span>
+          <strong>91%</strong>
+          <small>+8.4% this month</small>
+        </article>
+        <article>
+          <span>Review queue</span>
+          <strong>17</strong>
+          <small>5 need owner input</small>
+        </article>
+        <article>
+          <span>Avg. build time</span>
+          <strong>6m 24s</strong>
+          <small>-38s from last week</small>
+        </article>
+      </section>
+
+      <section class="studio-grid">
+        <div class="gallery-column" id="gallery">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Project gallery</p>
+              <h2>Recently generated apps</h2>
+            </div>
+            <button class="line-button" type="button">Filter</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-preview preview-one">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="project-meta">
+                <span class="status-pill ready">Ready</span>
+                <h3>Client onboarding portal</h3>
+                <p>AI intake, payments, dashboard, and role-based task spaces.</p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview preview-two">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="project-meta">
+                <span class="status-pill review">Review</span>
+                <h3>Founder investor room</h3>
+                <p>Pitch analytics, update letters, and secure data-room views.</p>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview preview-three">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="project-meta">
+                <span class="status-pill draft">Draft</span>
+                <h3>Internal ops hub</h3>
+                <p>Team requests, approval flows, and weekly workload reporting.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="notebook" id="workspace" aria-label="Studio command sections">
+          <section class="note-section">
+            <div class="note-title">
+              <span>01</span>
+              <h2>Command notebook</h2>
+            </div>
+            <ul class="task-list">
+              <li><span></span>Resolve copy variants for onboarding portal hero</li>
+              <li><span></span>Approve Supabase schema for investor room</li>
+              <li><span></span>Connect Stripe test keys before publish</li>
+            </ul>
+          </section>
+
+          <section class="note-section" id="signals">
+            <div class="note-title">
+              <span>02</span>
+              <h2>Build signals</h2>
+            </div>
+            <div class="signal-list">
+              <div><span>Prompt clarity</span><strong>87%</strong></div>
+              <div><span>UI consistency</span><strong>94%</strong></div>
+              <div><span>Data mapping</span><strong>78%</strong></div>
+            </div>
+          </section>
+
+          <section class="note-section" id="members">
+            <div class="note-title">
+              <span>03</span>
+              <h2>Review owners</h2>
+            </div>
+            <div class="member-stack">
+              <span>AM</span>
+              <span>JL</span>
+              <span>NK</span>
+              <button type="button" aria-label="Add reviewer">+</button>
+            </div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="lower-grid" id="settings">
+        <article class="panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Prompt library</p>
+              <h2>Reusable app instructions</h2>
+            </div>
+          </div>
+          <div class="command-list">
+            <button type="button"><span>Customer portal</span><strong>24 uses</strong></button>
+            <button type="button"><span>Marketplace admin</span><strong>18 uses</strong></button>
+            <button type="button"><span>AI intake form</span><strong>16 uses</strong></button>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Publishing lane</p>
+              <h2>Environment readiness</h2>
+            </div>
+          </div>
+          <div class="readiness">
+            <div><span style="width: 92%"></span></div>
+            <p><strong>92%</strong> checks passed across auth, database, responsive views, and billing setup.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

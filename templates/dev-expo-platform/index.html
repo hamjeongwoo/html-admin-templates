@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EAS Console Admin</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="EAS Console home">
+      <span class="brand-icon">E</span>
+      <span>EAS Console</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a class="active" href="#overview">Overview</a></li>
+        <li class="has-menu">
+          <button type="button" aria-expanded="false">Builds</button>
+          <div class="nav-panel">
+            <div>
+              <strong>Build Operations</strong>
+              <a href="#builds">Queued builds</a>
+              <a href="#timeline">Workflow timeline</a>
+              <div class="nav-depth">
+                <span>Profiles</span>
+                <a href="#builds">production</a>
+                <div class="nav-depth level-three">
+                  <span>iOS signing</span>
+                  <a href="#credentials">Provisioning profiles</a>
+                  <a href="#credentials">Apple certificates</a>
+                </div>
+                <a href="#builds">preview</a>
+              </div>
+            </div>
+            <div>
+              <strong>Automation</strong>
+              <a href="#channels">Submit jobs</a>
+              <a href="#fleet">Worker capacity</a>
+              <a href="#credentials">Credentials vault</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="#channels">Releases</a></li>
+        <li><a href="#fleet">Infrastructure</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#audit">Audit</a></li>
+      </ul>
+    </nav>
+    <a class="black-button compact" href="login.html">Operator login</a>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="eyebrow">React Native release operations</p>
+        <h1>Ship mobile builds with one calm command surface.</h1>
+        <p class="hero-text">Monitor EAS Build queues, release channels, credentials, and submit jobs from a white-canvas admin template built around a device-first operational view.</p>
+        <div class="hero-actions">
+          <button class="black-button" type="button">Start production build</button>
+          <a class="inline-link" href="#timeline">View deploy flow</a>
+        </div>
+      </div>
+
+      <div class="device-stage" aria-label="Build command device preview">
+        <div class="macbook">
+          <div class="mac-topbar">
+            <span></span><span></span><span></span>
+            <p>eas build --platform all --profile production</p>
+          </div>
+          <div class="terminal-grid">
+            <div class="terminal-lines">
+              <p><span>$</span> eas build:configure</p>
+              <p><span>ios</span> credentials loaded from vault</p>
+              <p><span>android</span> keystore verified</p>
+              <p><span>submit</span> TestFlight lane scheduled</p>
+            </div>
+            <div class="build-health">
+              <strong>98.7%</strong>
+              <span>fleet success rate</span>
+              <div class="health-bars">
+                <i style="height: 42%"></i>
+                <i style="height: 64%"></i>
+                <i style="height: 76%"></i>
+                <i style="height: 58%"></i>
+                <i style="height: 86%"></i>
+                <i style="height: 72%"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="iphone">
+          <div class="phone-speaker"></div>
+          <div class="app-preview">
+            <span class="app-icon"></span>
+            <strong>Orbit App</strong>
+            <small>v4.18.0 rc.7</small>
+            <div class="progress-ring">82%</div>
+            <p>OTA update promoted to preview channel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="command-strip" aria-label="Command overview">
+      <article>
+        <span>Build queue</span>
+        <strong>24</strong>
+        <small>6 high-priority jobs</small>
+      </article>
+      <article>
+        <span>Release trains</span>
+        <strong>8</strong>
+        <small>3 waiting for approval</small>
+      </article>
+      <article>
+        <span>Credential drift</span>
+        <strong>0</strong>
+        <small>all profiles valid</small>
+      </article>
+      <article>
+        <span>Store submits</span>
+        <strong>12</strong>
+        <small>today across teams</small>
+      </article>
+    </section>
+
+    <section class="workflow-section" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow">Workflow timeline</p>
+        <h2>Production deploy path</h2>
+      </div>
+      <div class="timeline" aria-label="Production workflow">
+        <article class="done">
+          <span>01</span>
+          <strong>Commit tagged</strong>
+          <p>release/4.18.0 locked by mobile platform team.</p>
+        </article>
+        <article class="done">
+          <span>02</span>
+          <strong>Build compiled</strong>
+          <p>iOS and Android artifacts uploaded to EAS storage.</p>
+        </article>
+        <article class="current">
+          <span>03</span>
+          <strong>QA gate</strong>
+          <p>Smoke test suite is running on preview devices.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <strong>Submit stores</strong>
+          <p>App Store Connect and Play Console submissions queued.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="build-column" id="builds">
+        <div class="section-heading inline">
+          <div>
+            <p class="eyebrow">Build grid</p>
+            <h2>Active EAS builds</h2>
+          </div>
+          <button class="black-button compact" type="button">New build</button>
+        </div>
+        <div class="build-grid">
+          <article class="build-card live">
+            <div class="card-top">
+              <span>ios / production</span>
+              <b>Running</b>
+            </div>
+            <h3>orbit-app #8127</h3>
+            <p>Hermes bundle, Apple Silicon medium worker</p>
+            <meter min="0" max="100" value="78">78%</meter>
+          </article>
+          <article class="build-card">
+            <div class="card-top">
+              <span>android / preview</span>
+              <b>Queued</b>
+            </div>
+            <h3>field-kit #1840</h3>
+            <p>Gradle cache hit expected, priority normal</p>
+            <meter min="0" max="100" value="24">24%</meter>
+          </article>
+          <article class="build-card dark-card">
+            <div class="card-top">
+              <span>code signing</span>
+              <b>Valid</b>
+            </div>
+            <pre><code>{
+  "profile": "production",
+  "ios": "dist-cert-2026",
+  "android": "upload-key-v3"
+}</code></pre>
+          </article>
+          <article class="build-card">
+            <div class="card-top">
+              <span>webhook</span>
+              <b>Delivered</b>
+            </div>
+            <h3>Slack release room</h3>
+            <p>Build complete notifications delivered in 384ms.</p>
+            <meter min="0" max="100" value="96">96%</meter>
+          </article>
+        </div>
+      </div>
+
+      <aside class="release-panel" id="channels">
+        <div class="section-heading">
+          <p class="eyebrow">Release channels</p>
+          <h2>OTA promotion</h2>
+        </div>
+        <div class="channel-list">
+          <article>
+            <span class="channel-dot production"></span>
+            <div>
+              <strong>production</strong>
+              <p>4.17.2 live for 92% of users</p>
+            </div>
+            <button type="button">Promote</button>
+          </article>
+          <article>
+            <span class="channel-dot preview"></span>
+            <div>
+              <strong>preview</strong>
+              <p>4.18.0 rc.7 under QA review</p>
+            </div>
+            <button type="button">Freeze</button>
+          </article>
+          <article>
+            <span class="channel-dot internal"></span>
+            <div>
+              <strong>internal</strong>
+              <p>Feature flags synced 14 min ago</p>
+            </div>
+            <button type="button">Diff</button>
+          </article>
+        </div>
+      </aside>
+    </section>
+
+    <section class="ops-grid">
+      <article class="ops-card" id="fleet">
+        <p class="eyebrow">Infrastructure</p>
+        <h2>Worker capacity</h2>
+        <div class="capacity-row"><span>macOS large</span><strong>18 / 24</strong></div>
+        <div class="capacity-row"><span>Linux medium</span><strong>41 / 56</strong></div>
+        <div class="capacity-row"><span>Reserved priority</span><strong>7 / 10</strong></div>
+      </article>
+      <article class="ops-card" id="credentials">
+        <p class="eyebrow">Credentials</p>
+        <h2>Signing inventory</h2>
+        <div class="token-row"><code>apple-team-9Q42</code><span>Valid</span></div>
+        <div class="token-row"><code>play-upload-key</code><span>Rotates in 63d</span></div>
+        <div class="token-row"><code>asc-api-key</code><span>Scoped</span></div>
+      </article>
+      <article class="ops-card" id="audit">
+        <p class="eyebrow">Audit</p>
+        <h2>Recent approvals</h2>
+        <ul class="audit-list">
+          <li><span>13:42</span> Hannah approved production OTA.</li>
+          <li><span>12:16</span> Build profile changed for Orbit App.</li>
+          <li><span>10:55</span> Android key access reviewed.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cursor Agent Console</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="console-shell">
+    <header class="compact-nav">
+      <a class="wordmark" href="index.html" aria-label="Cursor Agent Console home">
+        <span class="wordmark-mark">C</span>
+        <span>Cursor Agent Console</span>
+      </a>
+      <button class="nav-menu-button" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button>
+      <nav class="main-menu" id="main-menu" aria-label="Main navigation">
+        <ul>
+          <li><a class="active" href="#mission">Mission</a></li>
+          <li class="menu-stack">
+            <button type="button">Codebase</button>
+            <div class="nested-menu">
+              <a href="#workspaces">Workspaces</a>
+              <a href="#indexes">Indexes</a>
+              <div class="depth-two">
+                <span>Repository graph</span>
+                <a href="#symbols">Symbols</a>
+                <div class="depth-three">
+                  <span>Service map</span>
+                  <a href="#services">API surface</a>
+                  <a href="#services">Owner paths</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#agents">Agents</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#deployments">Deployments</a></li>
+          <li><a href="#settings">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="ghost-chip" type="button">Sync IDE</button>
+        <a class="cta-link" href="login.html">Operator login</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-board" id="mission" aria-label="Agent operation overview">
+        <div class="hero-copy">
+          <p class="kicker">Codebase operations / Seoul workspace</p>
+          <h1>Review the agent before it touches main.</h1>
+          <p>Cursor-style administration for autonomous edits, repository search, pull request triage, and IDE automation limits.</p>
+        </div>
+        <div class="mission-strip" aria-label="Daily mission metrics">
+          <article>
+            <span>Open runs</span>
+            <strong>18</strong>
+            <small>4 waiting for approval</small>
+          </article>
+          <article>
+            <span>Indexed repos</span>
+            <strong>42</strong>
+            <small>98.2% symbol coverage</small>
+          </article>
+          <article>
+            <span>Merge risk</span>
+            <strong>Low</strong>
+            <small>2 policy holds</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="workspace-grid">
+        <section class="ide-stage" id="agents" aria-label="IDE automation timeline">
+          <div class="ide-topline">
+            <div>
+              <p class="kicker">Live IDE mockup</p>
+              <h2>Refactor agent timeline</h2>
+            </div>
+            <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="ide-layout">
+            <aside class="file-rail" id="workspaces" aria-label="Open files">
+              <span class="rail-title">files</span>
+              <button class="file-pill active" type="button">src/agents/run.ts</button>
+              <button class="file-pill" type="button">packages/ui/timeline.tsx</button>
+              <button class="file-pill" type="button">docs/policy.md</button>
+              <button class="file-pill" type="button">tests/agent.spec.ts</button>
+            </aside>
+
+            <div class="editor-surface" id="indexes">
+              <pre><code><span class="muted">01</span> const run = await agent.plan({
+<span class="muted">02</span>   intent: "tighten review gates",
+<span class="muted">03</span>   repo: "ide-automation",
+<span class="muted">04</span>   tools: ["grep", "read", "edit"],
+<span class="muted">05</span>   requiresApproval: risk.score &gt; 0.32
+<span class="muted">06</span> });
+<span class="muted">07</span>
+<span class="muted">08</span> timeline.commit(run, {
+<span class="muted">09</span>   reviewer: "platform-owner",
+<span class="muted">10</span>   mergeWindow: "14:00 KST"
+<span class="muted">11</span> });</code></pre>
+            </div>
+
+            <ol class="agent-timeline" id="symbols" aria-label="Agent timeline">
+              <li data-step="thinking">
+                <span>thinking</span>
+                <strong>Plans ownership boundary</strong>
+                <small>00:12</small>
+              </li>
+              <li data-step="grep">
+                <span>grep</span>
+                <strong>Finds policy adapters</strong>
+                <small>00:28</small>
+              </li>
+              <li data-step="read">
+                <span>read</span>
+                <strong>Inspects failing spec</strong>
+                <small>01:07</small>
+              </li>
+              <li data-step="edit">
+                <span>edit</span>
+                <strong>Patches review gate</strong>
+                <small>01:46</small>
+              </li>
+              <li data-step="done">
+                <span>done</span>
+                <strong>Ready for PR review</strong>
+                <small>02:10</small>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <aside class="palette-rail" aria-label="Command palette">
+          <div class="palette-search">
+            <span aria-hidden="true">Ctrl K</span>
+            <input type="search" placeholder="Command, repo, branch" aria-label="Command palette search">
+          </div>
+          <section>
+            <h2>Command palette</h2>
+            <button type="button"><span>Run eval pack</span><em>agent.safe_eval</em></button>
+            <button type="button"><span>Freeze edits</span><em>policy.lock_write</em></button>
+            <button type="button"><span>Open branch diff</span><em>git.diff_agent</em></button>
+            <button type="button"><span>Assign reviewer</span><em>review.route</em></button>
+          </section>
+          <section class="limits-panel" id="settings">
+            <h2>Limits</h2>
+            <label><span>Autonomous edit cap</span><input type="range" min="1" max="10" value="6"></label>
+            <label><span>Tool risk threshold</span><input type="range" min="1" max="10" value="4"></label>
+          </section>
+        </aside>
+      </section>
+
+      <section class="lower-grid">
+        <section class="review-queue" id="reviews" aria-label="Code review queue">
+          <div class="section-header">
+            <div>
+              <p class="kicker">Review queue</p>
+              <h2>Pull requests requiring human judgment</h2>
+            </div>
+            <button class="ghost-chip" type="button">Batch approve low risk</button>
+          </div>
+          <div class="queue-table" role="table" aria-label="Pull request queue">
+            <div class="queue-row queue-head" role="row">
+              <span>PR</span><span>Agent</span><span>Risk</span><span>Status</span>
+            </div>
+            <div class="queue-row" role="row">
+              <span>#842 tighten approval boundary</span><span>refactor-runner</span><span>0.24</span><strong>Reviewing</strong>
+            </div>
+            <div class="queue-row" role="row">
+              <span>#838 remove stale provider flag</span><span>cleanup-copilot</span><span>0.11</span><strong>Ready</strong>
+            </div>
+            <div class="queue-row" role="row">
+              <span>#829 rewrite symbol index cache</span><span>index-agent</span><span>0.47</span><strong>Hold</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="ops-ledger" id="deployments" aria-label="Deployment and codebase ledger">
+          <div class="section-header">
+            <div>
+              <p class="kicker">Codebase ledger</p>
+              <h2 id="services">Automation drift</h2>
+            </div>
+          </div>
+          <div class="ledger-bars">
+            <div><span style="width: 82%"></span><strong>Tests covered 82%</strong></div>
+            <div><span style="width: 64%"></span><strong>Docs touched 64%</strong></div>
+            <div><span style="width: 36%"></span><strong>Deploy blocked 36%</strong></div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

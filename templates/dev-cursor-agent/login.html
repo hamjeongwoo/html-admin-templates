@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Cursor Agent Console</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="login-body">
+  <main class="login-shell">
+    <section class="login-editor" aria-label="Login context">
+      <a class="wordmark" href="index.html" aria-label="Back to dashboard">
+        <span class="wordmark-mark">C</span>
+        <span>Cursor Agent Console</span>
+      </a>
+      <div class="login-statement">
+        <p class="kicker">Secure operator access</p>
+        <h1>Sign in before approving autonomous code changes.</h1>
+        <p>Every approval is attached to branch, diff, policy version, and IDE session replay.</p>
+      </div>
+      <div class="login-code">
+        <pre><code>auth.require({
+  role: "codebase-operator",
+  scope: ["agent:approve", "repo:read"],
+  mfa: "webauthn"
+});</code></pre>
+      </div>
+    </section>
+
+    <section class="login-panel" aria-label="Operator login form">
+      <form>
+        <div class="form-heading">
+          <p class="kicker">Operator login</p>
+          <h2>Continue to console</h2>
+        </div>
+        <label>
+          <span>Email</span>
+          <input type="email" placeholder="operator@company.dev" autocomplete="email">
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" placeholder="............" autocomplete="current-password">
+        </label>
+        <div class="form-row">
+          <label class="check-line">
+            <input type="checkbox">
+            <span>Trust this IDE session</span>
+          </label>
+          <a href="#">Reset access</a>
+        </div>
+        <button class="primary-button" type="submit">Sign in</button>
+        <button class="secondary-button" type="button">Use passkey</button>
+      </form>
+    </section>
+  </main>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

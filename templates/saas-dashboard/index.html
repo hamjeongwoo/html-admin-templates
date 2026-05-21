@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaaS Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="logo" href="../../index.html">
+        <span class="logo-mark"></span>
+        <span>MetricOS</span>
+      </a>
+      <nav class="side-nav" aria-label="SaaS navigation">
+        <a class="active" href="#">Overview</a>
+        <a href="#">Customers</a>
+        <a href="#">Subscriptions</a>
+        <a href="#">Analytics</a>
+        <a href="#">Integrations</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard">
+      <header class="topbar">
+        <button class="menu-button" type="button" aria-label="Open menu">☰</button>
+        <label class="search-field">
+          <span>Search</span>
+          <input type="search" placeholder="Search customers, companies, events">
+        </label>
+        <div class="topbar-actions">
+          <button class="button button-secondary" type="button">Last 30 days</button>
+          <button class="icon-button" type="button" aria-label="Notifications"><span></span></button>
+          <div class="profile">
+            <span class="avatar">HJ</span>
+            <div>
+              <strong>Hannah</strong>
+              <small>Admin</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">Overview</p>
+          <h1>SaaS Dashboard</h1>
+        </div>
+        <a class="button button-primary" href="login.html">Login page</a>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <article class="metric-card">
+          <span>MRR</span>
+          <strong>$128.4K</strong>
+          <small class="positive">+12.8% vs last month</small>
+        </article>
+        <article class="metric-card">
+          <span>활성 고객</span>
+          <strong>8,492</strong>
+          <small class="positive">+428 accounts</small>
+        </article>
+        <article class="metric-card">
+          <span>신규 가입</span>
+          <strong>1,284</strong>
+          <small class="positive">+18.2% growth</small>
+        </article>
+        <article class="metric-card">
+          <span>이탈률</span>
+          <strong>2.6%</strong>
+          <small class="warning">-0.4% improved</small>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel chart-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>MRR Trend</h2>
+              <p>Monthly recurring revenue over the last 12 months</p>
+            </div>
+            <strong>$128.4K</strong>
+          </div>
+          <canvas id="mrrChart" height="120"></canvas>
+        </article>
+
+        <aside class="stack">
+          <article class="panel">
+            <h2>Action queue</h2>
+            <ul class="task-list">
+              <li><span></span>결제 실패 고객 12명 확인</li>
+              <li><span></span>업그레이드 가능 계정 8개 검토</li>
+              <li><span></span>지원 요청 5건 응답 대기</li>
+              <li><span></span>신규 엔터프라이즈 리드 확인</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h2>Plan mix</h2>
+            <div class="plan-row"><span>Free</span><strong>24%</strong></div>
+            <div class="bar"><span style="width:24%"></span></div>
+            <div class="plan-row"><span>Starter</span><strong>38%</strong></div>
+            <div class="bar"><span style="width:38%"></span></div>
+            <div class="plan-row"><span>Pro</span><strong>27%</strong></div>
+            <div class="bar"><span style="width:27%"></span></div>
+            <div class="plan-row"><span>Enterprise</span><strong>11%</strong></div>
+            <div class="bar"><span style="width:11%"></span></div>
+          </article>
+        </aside>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Recent customers</h2>
+            <p>Latest account activity and subscription value</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Company</th>
+                <th>Plan</th>
+                <th>Status</th>
+                <th>MRR</th>
+                <th>Last active</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Northstar Labs</td><td>Enterprise</td><td><span class="badge success">Active</span></td><td>$8,400</td><td>Today</td></tr>
+              <tr><td>Orbit Works</td><td>Pro</td><td><span class="badge success">Active</span></td><td>$2,120</td><td>Yesterday</td></tr>
+              <tr><td>Bright Desk</td><td>Starter</td><td><span class="badge warning">Review</span></td><td>$680</td><td>2 days ago</td></tr>
+              <tr><td>Atlas Sync</td><td>Pro</td><td><span class="badge success">Active</span></td><td>$1,940</td><td>3 days ago</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
